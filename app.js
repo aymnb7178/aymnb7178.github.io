@@ -18921,6 +18921,15 @@ Error generating stack: ` +
             " ↑",
           ),
         ),
+        ce.creditUrl && ce.ui.credit && h(
+          "p",
+          { className: "site-credit" },
+          ce.ui.credit.before,
+          " ",
+          h("a", { href: ce.creditUrl }, ce.ui.credit.name),
+          " ",
+          ce.ui.credit.after,
+        ),
       ),
     );
   }
