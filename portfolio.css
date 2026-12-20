@@ -131,6 +131,9 @@ html[dir=rtl] #about p{line-height:2.1}
 .foot-wrap .wordmark-huge .text-effect-segment{line-height:inherit}
 .copyright{font-size:13px;color:var(--muted);margin-top:24px}
 .copyright a{white-space:nowrap;color:var(--ink);font-weight:600}
+.site-credit{margin-top:20px;padding-top:18px;border-top:1px solid var(--hair);text-align:center;text-wrap:balance;color:var(--muted);font-size:13px;line-height:1.8}
+.site-credit a{color:#5842be;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em;padding-block:4px;white-space:nowrap}
+.site-credit a:hover,.site-credit a:focus-visible{color:var(--ink);text-decoration-thickness:2px}
 .detail-page{max-width:840px;margin:auto;padding:128px 24px 110px;position:relative;z-index:1}
 .detail-page h1{font-size:clamp(36px,6vw,60px);font-family:"Plus Jakarta Sans",Alexandria,sans-serif;margin:20px 0 6px}
 .detail-page img{width:100%;height:auto;border-radius:26px;margin:30px auto}
