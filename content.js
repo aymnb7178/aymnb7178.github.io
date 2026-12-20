@@ -1,5 +1,6 @@
 window.siteContent = {
   "shared": {
+    "creditUrl": "https://saheemgroup.com",
     "portrait": "images/aymen.png",
     "cv": "Aymen-Al-Erwi-CV.pdf",
     "email": "aymnb7178@gmail.com",
@@ -411,6 +412,11 @@ window.siteContent = {
       "socials": "Social",
       "profiles": "Profiles",
       "rights": "All rights reserved.",
+      "credit": {
+        "before": "Created and developed by",
+        "name": "Saheem",
+        "after": "Technology Group"
+      },
       "direct": "Email me directly",
       "social": {
         "instagram": "Instagram",
@@ -617,6 +623,11 @@ window.siteContent = {
       "socials": "حساباتي",
       "profiles": "روابط مهنية",
       "rights": "جميع الحقوق محفوظة.",
+      "credit": {
+        "before": "تم تطوير الموقع وإنشاؤه بواسطة منظومة",
+        "name": "سهيم",
+        "after": "التقنية"
+      },
       "direct": "راسلني مباشرة",
       "social": {
         "instagram": "إنستغرام",
